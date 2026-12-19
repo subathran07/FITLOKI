@@ -1,0 +1,14 @@
+{
+  "name": "fitloki",
+  "version": "1.6.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438",
+    "tempo-food-db": "^1.0.0"
+  }
+}
+
